@@ -1,0 +1,5 @@
+Azul padrão - #0C0C49
+Azul hover - #1046E2
+Bordas botão - #3AEDFF
+
+[products limit="4" orderby="price" order="ASC" category="laser" columns="4"]

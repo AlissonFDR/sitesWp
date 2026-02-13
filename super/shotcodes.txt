@@ -1,0 +1,23 @@
+Shortcodes:
+[products]
+[products limit="8" columns="4" orderby="date" order="DESC"]
+[products category="camisetas"]
+[products ids="12,34,56"]
+[products on_sale="true"]
+[woocommerce_cart]
+[woocommerce_checkout]
+[woocommerce_my_account]
+[woocommerce_product_search]
+[product_categories]
+[product_categories number="6" columns="3" parent="0"]
+[woocommerce_order_tracking]
+
+Plugins antigos
+[featured_products]
+[sale_products]
+[best_selling_products]
+[top_rated_products]
+[recent_products]
+
+Get_api
+[wpgetapi_endpoint id="via-cep" parse="true" cep="01001000"]
